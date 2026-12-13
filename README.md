@@ -1,7 +1,7 @@
 # agent-habit-proof
 
-In-turn gate for Moshen's agents. If ast-grep, a CGC pack, or a live
-smart-subagents dispatch did not run, the turn is not done.
+In-turn gate for Moshen's agents. If neither ast-grep nor a CGC pack
+ran, and the reply names no skip, the turn is not done.
 
 Not a retro. That is the improve-agents cron. Not a bar-namer. That is
 [do-it-properly](https://github.com/m-esm/do-it-properly).
